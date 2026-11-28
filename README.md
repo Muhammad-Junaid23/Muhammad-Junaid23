@@ -51,12 +51,12 @@
 An AI-powered university communication engine. Processes student queries via natural language, determines intent and department destination, calculates confidence scores, and routes tickets automatically or queues them for manual review.  
 
 ### 📱 You Too Art (Mobile App)
-**Flutter, Dart, Riverpod, REST API**  
+**Flutter, Dart, Riverpod, Supabase, REST API**  
 Cross-platform Flutter app for film & performing arts, featuring social feeds, role-matched casting calls, portfolios, and real-time chat.
 [View Repository](https://github.com/Muhammad-Junaid23/You_Too_Art)
 
 ### 📱 Event Management System (Mobile App)
-**Flutter, Dart, Riverpod, Supabase, REST API**  
+**Flutter, Dart, Riverpod, REST API**  
 A cross-platform mobile application for discovering and organizing community events and polls. Built with a modular, feature-first architecture and global reactive state management using Riverpod for instant UI updates.  
 [View Repository](https://github.com/Muhammad-Junaid23/Event_Management_App)
 
