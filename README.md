@@ -25,18 +25,18 @@
 
 ## 🚀 About Me
 
-- 🎓 **Computer Science Student** at Virtual University of Pakistan
 - 💼 Currently a **Flutter Developer Intern** at Skypulse Solutions, with past experience at Geekinate & Trust Nexus
-- 🌱 Building scalable Web & Mobile applications with **Flutter**, **React.js**, **Next.js**, and **TypeScript**
+- 🌱 Building scalable Web & Mobile applications with **Flutter**, **React.js**, **Next.js**, **Node Js**, **Express Js**, **MongoDB**, and **TypeScript**
 - 🤖 Actively exploring **AI/ML integration**, building LLM agents, RAG pipelines, and automated systems
 - 🎯 Focused on clean architecture, foundational understanding, and shipping production-ready products
+- 🎓 **Computer Science Student** at Virtual University of Pakistan
 
 ---
 
 ## 💼 Work Experience
 
 - **Flutter Developer Intern** @ **Skypulse Solutions** *(Sept 2026 – Present)*  
-  Building cross-platform mobile apps with Flutter, Dart, and Firebase. Leading independent development of production-grade features with Riverpod state management.
+  Building cross-platform mobile apps with Flutter, Dart, Supabase, and Firebase. Leading independent development of production-grade features with Riverpod state management.
 - **MERN Stack Developer Intern** @ **Geekinate** *(Dec 2024 – May 2025)*  
   Developed modern web applications using Next.js and React. Migrated legacy codebases and built reusable UI design systems.
 - **Frontend Developer Intern** @ **Trust Nexus** *(Jul 2025 – Dec 2025)*  
